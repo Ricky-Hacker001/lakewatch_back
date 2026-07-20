@@ -104,7 +104,6 @@ def login(request: LoginRequest):
         return {"token": "mock-user-token-67890", "role": "user"}
     raise HTTPException(status_code=401, detail="Invalid username or password")
 
-
 # ── Lakes ─────────────────────────────────────────────────────────────────────
 
 @app.get("/api/lakes", response_model=List[LakeResponse], tags=["Lakes"])
